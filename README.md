@@ -94,6 +94,6 @@
 ## 📫 Контакты
 
 - Telegram: @kostdmitry
-- Email: @kosterin-dima2@mail.ru
+- Email: kosterin-dima2@mail.ru
 
 ---
